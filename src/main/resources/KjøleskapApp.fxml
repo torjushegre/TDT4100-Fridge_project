@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="background" prefHeight="500.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="kjøleskap.KjøleskapProjectController">
+
+    <children>
+        <Text layoutX="397.0" layoutY="65.0" text="Kokebok oppskrifter" />
+        <Button layoutX="412.0" layoutY="133.0" onAction="#handleMakeSalad" text="Make Salad" />
+        <Button layoutX="385.0" layoutY="95.0" onAction="#handleMakePastaNMeat" text="Make Pasta and Meat" />
+        <Button layoutX="401.0" layoutY="175.0" onAction="#handleMakeOmelette" text="Make Omelette" />
+
+        <Text layoutX="136.0" layoutY="49.0" text="Legg til vare" />
+        <TextField fx:id="product" layoutX="14.0" layoutY="69.0" prefHeight="25.0" prefWidth="107.0" promptText="Produkt" />
+        <TextField fx:id="amount" layoutX="136.0" layoutY="69.0" prefHeight="26.0" prefWidth="70.0" promptText="Antall" />
+        <Button layoutX="217.0" layoutY="69.0" onAction="#handleAddProduct" text="Add Product" />
+
+        <Text layoutX="142.0" layoutY="123.0" text="Fjern vare" />
+        <TextField fx:id="removeProduct" layoutX="13.0" layoutY="131.0" prefHeight="25.0" prefWidth="107.0" promptText="Produkt" />
+        <TextField fx:id="removeAmount" layoutX="135.0" layoutY="131.0" prefHeight="25.0" prefWidth="70.0" promptText="Antall" />
+        <Button layoutX="216.0" layoutY="131.0" onAction="#handleRemoveProduct" text="Fjern produkt" />
+
+        <Button layoutX="399.0" layoutY="226.0" onAction="#handleShowFridgeContents" text="Vis kjøleskap" />
+        <Label fx:id="fridgeContents" layoutX="399.0" layoutY="256.0" text="Kjøleskapet er tomt" />
+
+        <Text layoutX="19.0" layoutY="192.0" text="Sjekk vare" />
+        <TextField fx:id="checkProduct" layoutX="13.0" layoutY="202.0" prefHeight="25.0" prefWidth="107.0" promptText="Produkt" />
+        <Button layoutX="129.0" layoutY="202.0" onAction="#handleCheckProduct" text="Sjekk" />
+        <Label fx:id="productAmountLabel" layoutX="182.0" layoutY="209.0" prefHeight="18.0" prefWidth="206.0" text="" />
+
+        <Button layoutX="16.0" layoutY="274.0" onAction="#handleTotalProducts" text="Tell produkter" />
+        <Label fx:id="totalProductsLabel" layoutX="15.0" layoutY="305.0" prefHeight="18.0" prefWidth="278.0" text="" />
+
+        <Button layoutX="264.0" layoutY="384.0" onAction="#handleCleanFridge" text="Tøm kjøleskapet" />
+
+        <Label fx:id="result" layoutX="247.0" layoutY="428.0" text="Status vises her" />
+      <Button layoutX="29.0" layoutY="384.0" mnemonicParsing="false" onAction="#handleLagreTilFil" text="Lagre til fil" />
+    <Button layoutX="154.0" layoutY="384.0" mnemonicParsing="false" onAction="#handleLesFraFil" text="Lese fra fil" />
+    </children>
+</AnchorPane>
